@@ -2,50 +2,23 @@
 
 **Emergency Vehicle Priority and Traffic Simulation System**
 
-A full-stack traffic-control dashboard and emergency vehicle signal preemption simulator built with **React + TypeScript + Vite**, **FastAPI**, **Eclipse SUMO + TraCI**, **Leaflet + OpenStreetMap**, **Recharts**, and **WebSockets**.
+A full-stack emergency-response command centre and traffic-signal preemption simulator built with **React + TypeScript + Vite**, **FastAPI**, **Eclipse SUMO + TraCI**, **Leaflet + OpenStreetMap**, **Recharts**, and **WebSockets**.
 
-> **Safety Notice:** This system is strictly a **local software simulation**. It does **not** connect to real traffic signal controllers, emergency dispatch systems, or government infrastructure.
+> **Safety Notice:** This system is strictly a **local software simulation**. All ambulance depots, traffic-signal overrides, and nearby-driver alerts are simulated inside Eclipse SUMO. It does **not** connect to real traffic signal controllers, hospital dispatch systems, SMS/WhatsApp gateways, or government infrastructure.
 
 ---
 
-## Project Structure
+## Core Capabilities
 
-```text
-AMBU1/
-├── frontend/
-│   └── src/
-│       ├── components/     # Header, ControlBar, KPI strip, AmbulancePanel, SignalMatrix, RouteComparison, EventLog
-│       ├── pages/          # DashboardPage
-│       ├── map/            # Leaflet + OpenStreetMap corridor map (real SUMO geometry & live vehicles)
-│       ├── charts/         # Recharts live speed, queue, and delay charts
-│       ├── services/       # Typed REST API client & WebSocket URL helper
-│       ├── hooks/          # useSimulationStream (REST hydration + WS auto-reconnect)
-│       ├── types/          # TypeScript models matching FastAPI schemas
-│       └── styles/         # Dark traffic-control design tokens & layout CSS
-├── backend/
-│   └── app/
-│       ├── api/            # FastAPI REST endpoints & /ws/simulation WebSocket stream
-│       ├── models/         # Pydantic telemetry, health, scenario, and routing schemas
-│       ├── services/       # SimulationService & WebSocketManager
-│       ├── simulation/     # SUMO network loader, TraCI preemption controller, live engine
-│       ├── routing/        # Dijkstra emergency corridor & bypass router
-│       └── core/           # Typed .env settings, SUMO_HOME resolver, logging
-├── simulation/
-│   ├── networks/           # corridor.nod.xml, corridor.edg.xml, corridor.typ.xml, compiled corridor.net.xml
-│   ├── routes/             # baseline_demand.rou.xml, heavy_demand.rou.xml
-│   ├── signals/            # corridor.tll.xml, signal_config.json
-│   └── scenarios/          # .sumocfg scenarios & scenarios.json catalog
-├── tests/                  # Pytest unit & API integration tests
-├── docs/                   # Architecture documentation
-├── requirements.txt
-├── pyproject.toml
-├── .env.example
-├── .gitignore
-├── setup.bat
-├── start_backend.bat
-├── start_frontend.bat
-└── start_all.bat
-```
+- **Dynamic Bengaluru Road Network:** Uses cached OpenStreetMap road geometry compiled into Eclipse SUMO (`bengaluru.net.xml`: 3,741 directed edges, 1,646 junctions, 101 SUMO `<tlLogic>` controllers resolved from 137 signalized junctions, and 27 cached OSM hospitals).
+- **Multi-Depot Sequential Two-Journey Missions:**
+  1. **Leg 1 (`Depot → Accident`):** Selects the available ambulance from 6 geographically distributed simulated depots (`DEP-N`, `DEP-S`, `DEP-W`, `DEP-E`, `DEP-C`, `DEP-SE`) with the **shortest connected road-network distance**.
+  2. **Victim Pickup:** Halts the ambulance on the accident road edge in SUMO for the configured `PICKUP_DURATION_SEC` (default `8.0s`) before Leg 2 begins.
+  3. **Leg 2 (`Accident → Hospital`):** Routes to the nearest reachable hospital by **road-network travel time** along actual SUMO edges and transitions the ambulance to `returning` after arrival.
+- **Safety-Verified 8-State Signal Preemption:** TraCI state machine enforcing `NORMAL → PREEMPTION_REQUESTED → YELLOW_TRANSITION → ALL_RED_CLEARANCE → EMERGENCY_GREEN → AMBULANCE_CLEARED → RESTORING_NORMAL → NORMAL_RESTORED` with pedestrian clearance timing and automatic restoration.
+- **Paired A/B Comparison & Exports:** Independently executes Normal vs. Green Corridor SUMO runs across shared seeds and exports CSV/JSON reports.
+- **Simulated V2X Nearby-Driver Alerts:** Flags simulated vehicles within a configurable proximity radius (no real messages sent).
+- **Live Command-Centre Dashboard:** Light-themed Leaflet + OpenStreetMap interface synchronized in real time via WebSockets, showing only the active route leg, moving vehicle markers, signal states, fleet availability, and a 7-stage mission-progress timeline.
 
 ---
 
@@ -60,22 +33,21 @@ AMBU1/
 ## Quick Start (Windows)
 
 1. **First-time setup** (creates `.env`, `.venv`, installs Python & frontend dependencies):
-   ```bat
-   setup.bat
+   ```powershell
+   & ".\setup.bat"
    ```
 2. **Launch backend and frontend together**:
-   ```bat
-   start_all.bat
+   ```powershell
+   & ".\start_all.bat"
    ```
    Or run them in separate terminals:
-   ```bat
-   start_backend.bat
-   start_frontend.bat
+   ```powershell
+   & ".\start_backend.bat"
+   & ".\start_frontend.bat"
    ```
 3. **Open the dashboard**:
    - Dashboard UI: http://127.0.0.1:5173
-   - Backend API docs (Swagger): http://127.0.0.1:8000/docs
-   - Health check: http://127.0.0.1:8000/api/health
+   - Interactive Docs (Swagger): http://127.0.0.1:8000/docs
 
 ---
 
@@ -91,7 +63,7 @@ npm install
 npm run build
 ```
 
-To rebuild the compiled Eclipse SUMO network (`simulation/networks/corridor.net.xml`):
+To rebuild the demo corridor network (`simulation/networks/corridor.net.xml`):
 
 ```powershell
 netconvert `
@@ -113,22 +85,7 @@ netconvert `
 | `city_corridor_baseline` | Moderate | `AMB-01` | OFF |
 | `city_corridor_heavy_congestion` | Heavy rush hour | `AMB-01`, `AMB-02` | ON |
 
-Use the **Green Corridor: ON / OFF** toggle before or during a run to compare ambulance travel times, stops, and cross-street queues under real TraCI signal preemption.
-
----
-
-## Key API Endpoints
-
-- `GET /api/health` — Backend, SUMO binary, TraCI, network, and WebSocket readiness.
-- `GET /api/scenarios` — Scenario catalog from `simulation/scenarios/scenarios.json`.
-- `GET /api/network` — Georeferenced road edges and signalized intersections (`J1`–`J4`).
-- `GET /api/routing/compare` — Dijkstra shortest-time comparison (arterial vs north/south bypass).
-- `GET /api/simulation/state` — Current `SimulationSnapshot`.
-- `POST /api/simulation/start` / `pause` / `resume` / `step` / `stop`
-- `POST /api/simulation/preemption` — Live preemption toggle.
-- `POST /api/simulation/speed` — Simulation tick delay (`0.05`–`2.0` s).
-- `POST /api/simulation/dispatch` — Inject an extra emergency ambulance into the active run.
-- `WS /ws/simulation` — Real-time telemetry stream pushed on every SUMO step.
+Use **Generate Random Emergency** to spawn a new dynamic two-leg Bengaluru incident, and use the **Green Corridor: ON / OFF** toggle or **Compare Both Scenarios** to evaluate simulated travel times, stops, and junction delays under real SUMO output.
 
 ---
 
