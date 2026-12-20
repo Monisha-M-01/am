@@ -1,0 +1,11 @@
+[project]
+name = "ambulance-green-corridor"
+version = "0.1.0"
+description = "Emergency Vehicle Priority and Traffic Simulation System powered by Eclipse SUMO, TraCI, FastAPI, and React."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+addopts = "-v"

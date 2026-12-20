@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/edges_file.xsd">
+    <!-- Main arterial eastbound (5 signalized junctions: J1..J5) -->
+    <edge id="W0_J1" from="W0" to="J1" type="arterial"/>
+    <edge id="J1_J2" from="J1" to="J2" type="arterial"/>
+    <edge id="J2_J3" from="J2" to="J3" type="arterial"/>
+    <edge id="J3_J4" from="J3" to="J4" type="arterial"/>
+    <edge id="J4_J5" from="J4" to="J5" type="arterial"/>
+    <edge id="J5_E0" from="J5" to="E0" type="arterial"/>
+
+    <!-- Main arterial westbound -->
+    <edge id="E0_J5" from="E0" to="J5" type="arterial"/>
+    <edge id="J5_J4" from="J5" to="J4" type="arterial"/>
+    <edge id="J4_J3" from="J4" to="J3" type="arterial"/>
+    <edge id="J3_J2" from="J3" to="J2" type="arterial"/>
+    <edge id="J2_J1" from="J2" to="J1" type="arterial"/>
+    <edge id="J1_W0" from="J1" to="W0" type="arterial"/>
+
+    <!-- North bypass eastbound / westbound -->
+    <edge id="N0_N1" from="N0" to="N1" type="bypass"/>
+    <edge id="N1_N2" from="N1" to="N2" type="bypass"/>
+    <edge id="N2_N3" from="N2" to="N3" type="bypass"/>
+    <edge id="N3_N4" from="N3" to="N4" type="bypass"/>
+    <edge id="N4_N5" from="N4" to="N5" type="bypass"/>
+    <edge id="N5_N6" from="N5" to="N6" type="bypass"/>
+    <edge id="N6_N5" from="N6" to="N5" type="bypass"/>
+    <edge id="N5_N4" from="N5" to="N4" type="bypass"/>
+    <edge id="N4_N3" from="N4" to="N3" type="bypass"/>
+    <edge id="N3_N2" from="N3" to="N2" type="bypass"/>
+    <edge id="N2_N1" from="N2" to="N1" type="bypass"/>
+    <edge id="N1_N0" from="N1" to="N0" type="bypass"/>
+
+    <!-- South bypass eastbound / westbound -->
+    <edge id="S0_S1" from="S0" to="S1" type="bypass"/>
+    <edge id="S1_S2" from="S1" to="S2" type="bypass"/>
+    <edge id="S2_S3" from="S2" to="S3" type="bypass"/>
+    <edge id="S3_S4" from="S3" to="S4" type="bypass"/>
+    <edge id="S4_S5" from="S4" to="S5" type="bypass"/>
+    <edge id="S5_S6" from="S5" to="S6" type="bypass"/>
+    <edge id="S6_S5" from="S6" to="S5" type="bypass"/>
+    <edge id="S5_S4" from="S5" to="S4" type="bypass"/>
+    <edge id="S4_S3" from="S4" to="S3" type="bypass"/>
+    <edge id="S3_S2" from="S3" to="S2" type="bypass"/>
+    <edge id="S2_S1" from="S2" to="S1" type="bypass"/>
+    <edge id="S1_S0" from="S1" to="S0" type="bypass"/>
+
+    <!-- Column 0 (West end) -->
+    <edge id="N0_W0" from="N0" to="W0" type="bypass"/>
+    <edge id="W0_N0" from="W0" to="N0" type="bypass"/>
+    <edge id="W0_S0" from="W0" to="S0" type="bypass"/>
+    <edge id="S0_W0" from="S0" to="W0" type="bypass"/>
+
+    <!-- Column 1 (J1) -->
+    <edge id="N1_J1" from="N1" to="J1" type="cross_street"/>
+    <edge id="J1_N1" from="J1" to="N1" type="cross_street"/>
+    <edge id="J1_S1" from="J1" to="S1" type="cross_street"/>
+    <edge id="S1_J1" from="S1" to="J1" type="cross_street"/>
+
+    <!-- Column 2 (J2) -->
+    <edge id="N2_J2" from="N2" to="J2" type="cross_street"/>
+    <edge id="J2_N2" from="J2" to="N2" type="cross_street"/>
+    <edge id="J2_S2" from="J2" to="S2" type="cross_street"/>
+    <edge id="S2_J2" from="S2" to="J2" type="cross_street"/>
+
+    <!-- Column 3 (J3) -->
+    <edge id="N3_J3" from="N3" to="J3" type="cross_street"/>
+    <edge id="J3_N3" from="J3" to="N3" type="cross_street"/>
+    <edge id="J3_S3" from="J3" to="S3" type="cross_street"/>
+    <edge id="S3_J3" from="S3" to="J3" type="cross_street"/>
+
+    <!-- Column 4 (J4) -->
+    <edge id="N4_J4" from="N4" to="J4" type="cross_street"/>
+    <edge id="J4_N4" from="J4" to="N4" type="cross_street"/>
+    <edge id="J4_S4" from="J4" to="S4" type="cross_street"/>
+    <edge id="S4_J4" from="S4" to="J4" type="cross_street"/>
+
+    <!-- Column 5 (J5) -->
+    <edge id="N5_J5" from="N5" to="J5" type="cross_street"/>
+    <edge id="J5_N5" from="J5" to="N5" type="cross_street"/>
+    <edge id="J5_S5" from="J5" to="S5" type="cross_street"/>
+    <edge id="S5_J5" from="S5" to="J5" type="cross_street"/>
+
+    <!-- Column 6 (East end) -->
+    <edge id="N6_E0" from="N6" to="E0" type="bypass"/>
+    <edge id="E0_N6" from="E0" to="N6" type="bypass"/>
+    <edge id="E0_S6" from="E0" to="S6" type="bypass"/>
+    <edge id="S6_E0" from="S6" to="E0" type="bypass"/>
+</edges>

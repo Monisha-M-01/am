@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- Vehicle types with varied speed profiles -->
+    <vType id="passenger" vClass="passenger" length="4.5" maxSpeed="13.89" accel="2.6" decel="4.5" sigma="0.5" speedFactor="1.0" speedDev="0.1" color="56,189,248"/>
+    <vType id="suv" vClass="passenger" length="5.0" maxSpeed="12.8" accel="2.3" decel="4.2" sigma="0.5" speedFactor="0.94" speedDev="0.1" color="148,163,184"/>
+    <vType id="bus" vClass="bus" length="11.5" maxSpeed="10.2" accel="1.4" decel="3.5" sigma="0.4" speedFactor="0.82" color="251,191,36"/>
+    <vType id="truck" vClass="truck" length="9.0" maxSpeed="9.5" accel="1.2" decel="3.2" sigma="0.45" speedFactor="0.78" color="168,85,247"/>
+    <vType id="ambulance" vClass="emergency" guiShape="emergency" length="6.2" maxSpeed="18.5" accel="3.6" decel="5.5" sigma="0.1" speedFactor="1.28" color="239,68,68"/>
+
+    <!-- Primary 5-signal arterial corridor routes -->
+    <route id="corridor_eb" edges="W0_J1 J1_J2 J2_J3 J3_J4 J4_J5 J5_E0"/>
+    <route id="corridor_wb" edges="E0_J5 J5_J4 J4_J3 J3_J2 J2_J1 J1_W0"/>
+
+    <!-- Cross-street routes creating realistic signal conflict & queues -->
+    <route id="cross_1_sb" edges="N1_J1 J1_S1"/>
+    <route id="cross_1_nb" edges="S1_J1 J1_N1"/>
+    <route id="cross_2_sb" edges="N2_J2 J2_S2"/>
+    <route id="cross_2_nb" edges="S2_J2 J2_N2"/>
+    <route id="cross_3_sb" edges="N3_J3 J3_S3"/>
+    <route id="cross_3_nb" edges="S3_J3 J3_N3"/>
+    <route id="cross_4_sb" edges="N4_J4 J4_S4"/>
+    <route id="cross_4_nb" edges="S4_J4 J4_N4"/>
+    <route id="cross_5_sb" edges="N5_J5 J5_S5"/>
+    <route id="cross_5_nb" edges="S5_J5 J5_N5"/>
+
+    <!-- Bypass routes -->
+    <route id="north_eb" edges="N0_N1 N1_N2 N2_N3 N3_N4 N4_N5 N5_N6"/>
+    <route id="south_wb" edges="S6_S5 S5_S4 S4_S3 S3_S2 S2_S1 S1_S0"/>
+
+    <!-- Moderate urban background traffic -->
+    <flow id="flow_eb_car" type="passenger" route="corridor_eb" begin="0" end="600" vehsPerHour="420" departLane="best" departSpeed="max"/>
+    <flow id="flow_eb_bus" type="bus" route="corridor_eb" begin="10" end="600" vehsPerHour="60" departLane="0" departSpeed="max"/>
+    <flow id="flow_eb_truck" type="truck" route="corridor_eb" begin="20" end="600" vehsPerHour="45" departLane="0" departSpeed="max"/>
+    <flow id="flow_wb_car" type="suv" route="corridor_wb" begin="0" end="600" vehsPerHour="380" departLane="best" departSpeed="max"/>
+
+    <flow id="flow_c1_sb" type="passenger" route="cross_1_sb" begin="0" end="600" vehsPerHour="260" departLane="best" departSpeed="max"/>
+    <flow id="flow_c1_nb" type="suv" route="cross_1_nb" begin="0" end="600" vehsPerHour="240" departLane="best" departSpeed="max"/>
+    <flow id="flow_c2_sb" type="passenger" route="cross_2_sb" begin="0" end="600" vehsPerHour="300" departLane="best" departSpeed="max"/>
+    <flow id="flow_c2_nb" type="passenger" route="cross_2_nb" begin="0" end="600" vehsPerHour="280" departLane="best" departSpeed="max"/>
+    <flow id="flow_c3_sb" type="suv" route="cross_3_sb" begin="0" end="600" vehsPerHour="280" departLane="best" departSpeed="max"/>
+    <flow id="flow_c3_nb" type="passenger" route="cross_3_nb" begin="0" end="600" vehsPerHour="260" departLane="best" departSpeed="max"/>
+    <flow id="flow_c4_sb" type="passenger" route="cross_4_sb" begin="0" end="600" vehsPerHour="260" departLane="best" departSpeed="max"/>
+    <flow id="flow_c4_nb" type="suv" route="cross_4_nb" begin="0" end="600" vehsPerHour="250" departLane="best" departSpeed="max"/>
+    <flow id="flow_c5_sb" type="passenger" route="cross_5_sb" begin="0" end="600" vehsPerHour="240" departLane="best" departSpeed="max"/>
+    <flow id="flow_c5_nb" type="suv" route="cross_5_nb" begin="0" end="600" vehsPerHour="260" departLane="best" departSpeed="max"/>
+
+    <flow id="flow_n_eb" type="passenger" route="north_eb" begin="0" end="600" vehsPerHour="150" departLane="best" departSpeed="max"/>
+    <flow id="flow_s_wb" type="suv" route="south_wb" begin="0" end="600" vehsPerHour="150" departLane="best" departSpeed="max"/>
+</routes>

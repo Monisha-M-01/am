@@ -1,0 +1,36 @@
+{
+  "corridor_id": "central_hospital_demo",
+  "corridor_name": "Central Hospital Emergency Arterial (Demo Corridor)",
+  "city": "Bengaluru, India",
+  "description": "Configurable urban arterial demo corridor connecting Westside Ambulance Staging to East Trauma Center Hospital. Uses real OpenStreetMap road geometry when fetched via Overpass API, or clearly labeled generated test network otherwise.",
+  "osm": {
+    "enabled": true,
+    "overpass_url": "https://overpass-api.de/api/interpreter",
+    "timeout_sec": 25,
+    "bbox": {
+      "south": 12.9685,
+      "west": 77.5895,
+      "north": 12.9746,
+      "east": 77.6105
+    },
+    "cached_osm_file": "simulation/networks/osm_corridor.osm",
+    "compiled_net_file": "simulation/networks/osm_corridor.net.xml"
+  },
+  "fallback_network_file": "simulation/networks/corridor.net.xml",
+  "origin": {
+    "node_id": "W0",
+    "name": "Westside Ambulance Station (W0)",
+    "role": "Emergency Dispatch Staging Bay"
+  },
+  "destination": {
+    "node_id": "E0",
+    "name": "East Trauma Center Hospital",
+    "role": "Level-1 Emergency Receiving Hospital"
+  },
+  "congestion_thresholds": {
+    "moderate_speed_ratio": 0.65,
+    "heavy_speed_ratio": 0.35,
+    "moderate_halting_count": 2,
+    "heavy_halting_count": 4
+  }
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vehicle id="AMB-01" type="ambulance" route="corridor_eb" depart="20" departLane="1" departSpeed="max"/>
+    <vehicle id="AMB-02" type="ambulance" route="corridor_wb" depart="85" departLane="1" departSpeed="max"/>
+</routes>

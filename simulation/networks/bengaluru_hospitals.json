@@ -1,0 +1,283 @@
+{
+  "city": "Bengaluru, India",
+  "bbox": {
+    "south": 12.958,
+    "west": 77.59,
+    "north": 12.986,
+    "east": 77.624
+  },
+  "source": "osm_overpass_cached",
+  "count": 27,
+  "hospitals": [
+    {
+      "id": "osm_node_1005544881",
+      "name": "Mallya Audikesh Diagnostics Center",
+      "lat": 12.981505,
+      "lon": 77.601194,
+      "emergency_tag": null,
+      "address": "Infantry Road",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": false
+    },
+    {
+      "id": "osm_node_1454651986",
+      "name": "Narayana Netralaya",
+      "lat": 12.96714,
+      "lon": 77.609448,
+      "emergency_tag": null,
+      "address": "#37, Castle Street, Opp Sacred Heart Church, Ashok Nagar, B.E",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": false
+    },
+    {
+      "id": "osm_node_3773028057",
+      "name": "HCG Cancer Hospital",
+      "lat": 12.960316,
+      "lon": 77.593049,
+      "emergency_tag": null,
+      "address": "44-45/2, 2nd Cross Raja Rammohan Roy Extn Off Lalbagh Double Road",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": true
+    },
+    {
+      "id": "osm_node_3922280181",
+      "name": "Health Care Global",
+      "lat": 12.958476,
+      "lon": 77.591928,
+      "emergency_tag": null,
+      "address": null,
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": true
+    },
+    {
+      "id": "osm_node_4446289881",
+      "name": "Hsis Gosha Hospital",
+      "lat": 12.985698,
+      "lon": 77.605858,
+      "emergency_tag": null,
+      "address": "Tasker Town, Near-KSPCB Limited, Shivaji Nagar, Sulthangunta, Shivaji Nagar",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": false
+    },
+    {
+      "id": "osm_node_6939048258",
+      "name": "HCG",
+      "lat": 12.960531,
+      "lon": 77.592659,
+      "emergency_tag": null,
+      "address": "No 44-45/2, 2nd Cross, Raja Rammohan Roy Extension, Opposite Double Road",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": true
+    },
+    {
+      "id": "osm_node_6939719899",
+      "name": "Phoenix Hospital, Bengaluru Urban",
+      "lat": 12.960803,
+      "lon": 77.591172,
+      "emergency_tag": null,
+      "address": "26, 1st Main, 2nd Cross, Ckc Garden Off Mission Road",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": true
+    },
+    {
+      "id": "osm_node_6944239588",
+      "name": "Manjushree Speciality Hospital",
+      "lat": 12.982584,
+      "lon": 77.612493,
+      "emergency_tag": null,
+      "address": "22/70, St. John`S Road, (Opposite R B A N M S Ground)",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": true
+    },
+    {
+      "id": "osm_node_6944400815",
+      "name": "Bhavatprabhu Hospitals Pvt Limited",
+      "lat": 12.967061,
+      "lon": 77.590316,
+      "emergency_tag": null,
+      "address": "No.2 , 8Th A Main,S.R.Nagar,Near Corporation Offices",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": true
+    },
+    {
+      "id": "osm_node_6944418996",
+      "name": "Nikad Ortho Centre",
+      "lat": 12.975802,
+      "lon": 77.618481,
+      "emergency_tag": null,
+      "address": "No.1 Haudin Road, Off Ulsoor Road",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": true
+    },
+    {
+      "id": "osm_node_6947504038",
+      "name": "Republic Hospital",
+      "lat": 12.964162,
+      "lon": 77.598225,
+      "emergency_tag": null,
+      "address": "No. 5, Langford Gardens, Near Richmond Circle",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": true
+    },
+    {
+      "id": "osm_node_6947915400",
+      "name": "Pd Hinduja Sindhi Hospital",
+      "lat": 12.964636,
+      "lon": 77.592651,
+      "emergency_tag": null,
+      "address": "Sindhi Hospital Road Sampangiramnagar S R Nagar",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": true
+    },
+    {
+      "id": "osm_node_7576958032",
+      "name": "Rahul Maternity & Child Health Centre",
+      "lat": 12.959623,
+      "lon": 77.614682,
+      "emergency_tag": null,
+      "address": "Austin Town, Neelasandra, Bengaluru",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": true
+    },
+    {
+      "id": "osm_node_7576958064",
+      "name": "Alisa Eye Hospital",
+      "lat": 12.96523,
+      "lon": 77.610433,
+      "emergency_tag": null,
+      "address": "Campbell Road, Bangalore",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": true
+    },
+    {
+      "id": "osm_node_7576958092",
+      "name": "Shas Eye Care",
+      "lat": 12.960296,
+      "lon": 77.614714,
+      "emergency_tag": null,
+      "address": "Victoria Layout, Bengaluru",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": true
+    },
+    {
+      "id": "osm_node_7576958106",
+      "name": "Gleneagles Global Hospitals",
+      "lat": 12.96545,
+      "lon": 77.599904,
+      "emergency_tag": null,
+      "address": "Richmond Road, Shanthala Nagar, Ashok Nagar, Bengaluru",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": true
+    },
+    {
+      "id": "osm_node_7576958120",
+      "name": "Dr. Rudrappa's Hospital",
+      "lat": 12.96503,
+      "lon": 77.595495,
+      "emergency_tag": null,
+      "address": "Sampangi Rama Nagara, Bengaluru",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": true
+    },
+    {
+      "id": "osm_node_12389587601",
+      "name": "St Philomenas Hospital OPD Building",
+      "lat": 12.965851,
+      "lon": 77.610901,
+      "emergency_tag": null,
+      "address": "Mother Teresa Road",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": false
+    },
+    {
+      "id": "osm_node_12737013801",
+      "name": "Hosmat Hospitals",
+      "lat": 12.964473,
+      "lon": 77.614302,
+      "emergency_tag": null,
+      "address": "Palmgrove Road, Stage 2, Xavier Layout, Victoria Layout",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": false
+    },
+    {
+      "id": "osm_way_38750705",
+      "name": "Vydehi Superspeciality Hospital",
+      "lat": 12.968155,
+      "lon": 77.595042,
+      "emergency_tag": null,
+      "address": "No.2 Vittal Mallya Road",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": false
+    },
+    {
+      "id": "osm_way_45444044",
+      "name": "Bowring and Lady Curzon Hospitals",
+      "lat": 12.983011,
+      "lon": 77.604712,
+      "emergency_tag": null,
+      "address": "Lady Curzon Road, Shivaji Nagar",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": false
+    },
+    {
+      "id": "osm_way_52063534",
+      "name": "Sir Haji Ismail Gosha Sait Hospital",
+      "lat": 12.983717,
+      "lon": 77.599792,
+      "emergency_tag": null,
+      "address": "Venkataswamy Naidu Road",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": false
+    },
+    {
+      "id": "osm_way_124760551",
+      "name": "Sparsh Hospital For Advanced Surgeries, Bengaluru Urban",
+      "lat": 12.983334,
+      "lon": 77.594536,
+      "emergency_tag": null,
+      "address": "# 146, Infantry Road, Prestige Opal Building, Opp Police Commissioners Office",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": false
+    },
+    {
+      "id": "osm_way_148065730",
+      "name": "Hosmat Hospital",
+      "lat": 12.969103,
+      "lon": 77.613323,
+      "emergency_tag": "yes",
+      "address": "45 Magrath Road, Off Richmond Road",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": false
+    },
+    {
+      "id": "osm_way_256703169",
+      "name": "P.D. Hinduja Sindhi Hospital",
+      "lat": 12.964441,
+      "lon": 77.592675,
+      "emergency_tag": "yes",
+      "address": "1215 A Cross Sindhi Hospital Road, Sampangiramnagar",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": false
+    },
+    {
+      "id": "osm_way_487956103",
+      "name": "St. Philomena's Hospital",
+      "lat": 12.964957,
+      "lon": 77.611185,
+      "emergency_tag": null,
+      "address": "No. 4, Mother Theresa Road, Campbell Road",
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": false
+    },
+    {
+      "id": "osm_way_1064840032",
+      "name": "Vikram Aura Hospitals",
+      "lat": 12.965658,
+      "lon": 77.609722,
+      "emergency_tag": null,
+      "address": null,
+      "source": "osm_overpass_cached",
+      "metadata_incomplete": true
+    }
+  ]
+}

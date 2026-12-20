@@ -1,0 +1,38 @@
+{
+  "corridor_name": "Central Hospital Emergency Arterial (5 Signalized Junctions)",
+  "origin_label": "Westside Ambulance Station (W0)",
+  "destination_label": "East Trauma Center Hospital (E0)",
+  "city_note": "Georeferenced generated test network (local simulation only - no live traffic hardware).",
+  "intersections": [
+    {
+      "id": "J1",
+      "name": "Civic Plaza",
+      "cross_street": "1st Cross Ave",
+      "order": 1
+    },
+    {
+      "id": "J2",
+      "name": "Central Market",
+      "cross_street": "Market North-South Rd",
+      "order": 2
+    },
+    {
+      "id": "J3",
+      "name": "Metro Hub",
+      "cross_street": "Station Link Rd",
+      "order": 3
+    },
+    {
+      "id": "J4",
+      "name": "University Gate",
+      "cross_street": "Campus Blvd",
+      "order": 4
+    },
+    {
+      "id": "J5",
+      "name": "Hospital Avenue",
+      "cross_street": "Trauma Access Rd",
+      "order": 5
+    }
+  ]
+}

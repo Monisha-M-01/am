@@ -1,0 +1,49 @@
+{
+  "city": "Bengaluru, India",
+  "source": "simulated_depots",
+  "disclaimer": "All ambulance depots below are SIMULATED staging positions snapped to real OpenStreetMap road edges. They do NOT represent actual ambulance stations.",
+  "depots": [
+    {
+      "id": "DEP-N",
+      "name": "Simulated Depot · North (Shivajinagar / Queens Rd)",
+      "ambulance_id": "AMB-N",
+      "target_lat": 12.9895,
+      "target_lon": 77.6080
+    },
+    {
+      "id": "DEP-S",
+      "name": "Simulated Depot · South (Shantinagar / Langford)",
+      "ambulance_id": "AMB-S",
+      "target_lat": 12.9595,
+      "target_lon": 77.6040
+    },
+    {
+      "id": "DEP-W",
+      "name": "Simulated Depot · West (Vasanth / Kasturba Rd)",
+      "ambulance_id": "AMB-W",
+      "target_lat": 12.9745,
+      "target_lon": 77.5900
+    },
+    {
+      "id": "DEP-E",
+      "name": "Simulated Depot · East (Indiranagar / Old Airport Rd)",
+      "ambulance_id": "AMB-E",
+      "target_lat": 12.9745,
+      "target_lon": 77.6305
+    },
+    {
+      "id": "DEP-C",
+      "name": "Simulated Depot · Central (MG Road / Residency)",
+      "ambulance_id": "AMB-C",
+      "target_lat": 12.9745,
+      "target_lon": 77.6105
+    },
+    {
+      "id": "DEP-SE",
+      "name": "Simulated Depot · Southeast (Domlur / EGL)",
+      "ambulance_id": "AMB-SE",
+      "target_lat": 12.9610,
+      "target_lon": 77.6245
+    }
+  ]
+}

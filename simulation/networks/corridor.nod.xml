@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/nodes_file.xsd">
+    <!-- North bypass row (lat 12.9740) - 5 signalized cross-street columns + west/east ends -->
+    <node id="N0" x="77.5900" y="12.9740" type="priority"/>
+    <node id="N1" x="77.5934" y="12.9740" type="priority"/>
+    <node id="N2" x="77.5968" y="12.9740" type="priority"/>
+    <node id="N3" x="77.6002" y="12.9740" type="priority"/>
+    <node id="N4" x="77.6036" y="12.9740" type="priority"/>
+    <node id="N5" x="77.6070" y="12.9740" type="priority"/>
+    <node id="N6" x="77.6104" y="12.9740" type="priority"/>
+
+    <!-- Main emergency corridor arterial (lat 12.9715): W0 -> J1 -> J2 -> J3 -> J4 -> J5 -> E0 -->
+    <node id="W0" x="77.5900" y="12.9715" type="priority"/>
+    <node id="J1" x="77.5934" y="12.9715" type="traffic_light" tl="J1" tlType="static"/>
+    <node id="J2" x="77.5968" y="12.9715" type="traffic_light" tl="J2" tlType="static"/>
+    <node id="J3" x="77.6002" y="12.9715" type="traffic_light" tl="J3" tlType="static"/>
+    <node id="J4" x="77.6036" y="12.9715" type="traffic_light" tl="J4" tlType="static"/>
+    <node id="J5" x="77.6070" y="12.9715" type="traffic_light" tl="J5" tlType="static"/>
+    <node id="E0" x="77.6104" y="12.9715" type="priority"/>
+
+    <!-- South bypass row (lat 12.9690) -->
+    <node id="S0" x="77.5900" y="12.9690" type="priority"/>
+    <node id="S1" x="77.5934" y="12.9690" type="priority"/>
+    <node id="S2" x="77.5968" y="12.9690" type="priority"/>
+    <node id="S3" x="77.6002" y="12.9690" type="priority"/>
+    <node id="S4" x="77.6036" y="12.9690" type="priority"/>
+    <node id="S5" x="77.6070" y="12.9690" type="priority"/>
+    <node id="S6" x="77.6104" y="12.9690" type="priority"/>
+</nodes>
